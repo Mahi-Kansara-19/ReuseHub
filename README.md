@@ -1,6 +1,5 @@
 # ♻️ ReuseHub
-
-### 🌍 AI-Powered Circular Economy & Smart Waste Recycling Marketplace
+### AI-Powered B2B Marketplace for Circular Economy and Waste Reuse
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=node.js)
@@ -9,217 +8,212 @@
 ![Render](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render)
 ![License](https://img.shields.io/badge/License-ISC-blue)
 
-ReuseHub is a comprehensive AI-powered web platform that bridges the gap between waste suppliers (businesses with recyclable industrial or commercial waste) and buyers (recyclers and manufacturing units looking for secondary raw materials).
+## 🌍 About ReuseHub
 
-The platform promotes a circular economy by helping businesses reuse valuable waste instead of sending it to landfills. Using a custom Multi-Agent LangGraph workflow, ReuseHub analyzes waste listings, recommends pricing, calculates sustainability metrics, ranks potential buyers, and generates official sustainability certificates.
+ReuseHub is an AI-powered web platform that facilitates the exchange of reusable industrial and commercial waste between businesses. It connects suppliers who have recyclable or reusable materials with buyers, including recycling companies and manufacturing units, that can utilize these materials as secondary raw resources.
+
+The platform supports a circular economy by making waste materials easier to discover, evaluate, and reuse instead of sending them to landfills.
+
+Built using the MERN stack and a custom LangGraph multi-agent workflow, ReuseHub provides intelligent waste analysis, buyer matching, pricing recommendations, and sustainability insights. It also enables suppliers to generate sustainability certificates for successful recycling transactions.
 
 ---
 
-# 🚀 Live Demo
+## 🚀 Live Application
 
-### 🌐 Frontend
-
+**Frontend:**  
 https://reuse-hub-neon.vercel.app
 
-### ⚙️ Backend API
-
+**Backend API:**  
 https://reusehub-nfqo.onrender.com
 
 ---
 
-# ✨ Features
+## ✨ Key Features
 
-## 👤 Authentication
+### 👤 Authentication and User Management
 
-- Secure JWT Authentication
-- Google Sign-In
-- Password Encryption using bcrypt
-- Forgot Password via Email
-- Role-based Authentication
-- Profile Management
+- Secure account registration and login
+- Google Sign-In integration
+- JWT-based authentication
+- Password hashing using bcrypt
+- Email-based password recovery
+- Role-based access control
+- User profile management
 
----
+### 🏭 Supplier Module
 
-## 🏭 Supplier Features
+- Create and manage waste-material listings
+- Submit material descriptions and quantity details
+- Get AI-assisted waste analysis
+- Receive recommended pricing
+- View sustainability scores and carbon savings
+- Access supplier dashboard analytics
+- Generate and download sustainability certificates in PDF format
 
-- Create Waste Listings
-- Upload Waste Details
-- Manage Listings
-- View Dashboard
-- AI Waste Analysis
-- Price Recommendation
-- Sustainability Score
-- Carbon Offset Calculation
-- Generate Sustainability Certificates
-- Download Printable PDF Certificates
+### 🛒 Buyer Module
 
----
+- Submit requirements for raw materials
+- Explore available waste listings
+- Search materials based on requirements
+- Filter listings by category and location
+- Discover relevant suppliers
+- View AI-generated buyer matching recommendations
 
-## 🛒 Buyer Features
+### 🤖 AI-Powered Capabilities
 
-- Register Material Demands
-- Browse Marketplace
-- Search Listings
-- Filter by Category
-- Filter by Location
-- Match with Suppliers
-- View AI Ranked Matches
+- Automated listing validation
+- Waste category and quality assessment
+- Recyclability evaluation
+- Intelligent supplier-buyer matching
+- Buyer ranking based on matching criteria
+- Smart price recommendations
+- Carbon emission savings estimation
+- Landfill reduction analysis
+- Sustainability insights
+- AI-generated recommendation explanations
 
----
+### 📊 Dashboard and Analytics
 
-## 🤖 AI Features
+- Monthly waste activity reports
+- Category-based data visualization
+- Total waste recycled
+- Estimated CO₂ savings
+- Active listing statistics
+- Successful matching statistics
+- Public sustainability information
 
-- Listing Validation
-- Waste Quality Analysis
-- AI Buyer Matching
-- Buyer Ranking
-- Smart Price Recommendation
-- Carbon Emission Savings
-- Landfill Reduction Estimation
-- Sustainability Insights
-- Recommendation Explanation
+### 📧 Additional Functionalities
 
----
-
-## 📊 Dashboard & Analytics
-
-- Monthly Waste Statistics
-- Category-wise Charts
-- Total Waste Recycled
-- CO₂ Saved
-- Active Listings
-- Successful Matches
-- Public Sustainability Statistics
-
----
-
-## 📧 Additional Features
-
-- Contact Form
-- Email Notifications
-- QR Verified Certificates
-- Responsive Design
-- Modern Animations
-- Admin Dashboard
+- Contact form integration
+- Email notifications
+- QR-verifiable sustainability certificates
+- Responsive user interface
+- Animated interface elements
+- Administrative dashboard
 
 ---
 
-# 🛠️ Technology Stack
+## 🛠️ Technology Stack
 
-## Frontend
-
-- React 19
-- Vite
-- Tailwind CSS v4
-- Framer Motion
-- Axios
-- Lucide React
-- Recharts
-- jsPDF
-- html-to-image
-- react-to-print
-- Google OAuth
-
----
-
-## Backend
-
-- Node.js
-- Express.js
-- MongoDB Atlas
-- Mongoose
-- JWT Authentication
-- bcryptjs
-- Passport.js
-- Google OAuth
-- Nodemailer
-- LangChain
-- LangGraph
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, Vite, Tailwind CSS v4 |
+| UI and Animations | Framer Motion, Lucide React |
+| Data Visualization | Recharts |
+| HTTP Requests | Axios |
+| Document Generation | jsPDF, html-to-image, react-to-print |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| Authentication | JWT, bcryptjs, Passport.js, Google OAuth |
+| Email Services | Nodemailer |
+| AI Integration | LangChain, LangGraph |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
 
 ---
 
-## Deployment
+## 🧠 LangGraph Multi-Agent Architecture
 
-### Frontend
+ReuseHub uses a custom **LangGraph StateGraph** to process waste listings and generate relevant buyer recommendations.
 
-- Vercel
-
-### Backend
-
-- Render
-
-### Database
-
-- MongoDB Atlas
-
----
-
-# 🧠 LangGraph Multi-Agent Workflow
-
-ReuseHub uses a custom **LangGraph StateGraph** workflow to analyze every waste listing before recommending potential buyers.
-
-The workflow consists of multiple specialized AI agents:
+The workflow consists of seven specialized agents, each responsible for a particular stage of the evaluation process.
 
 ### 1. Listing Validator
 
-- Validates mandatory fields
-- Checks duplicate listings
-- Verifies quantity ranges
-- Detects unrealistic pricing
+Checks submitted listing information before further processing.
+
+- Verifies mandatory listing fields
+- Identifies duplicate listings
+- Checks quantity ranges
+- Flags potentially unrealistic pricing
 
 ### 2. Waste Analysis Agent
 
-- Identifies waste category
-- Grades recyclability
-- Calculates waste quality score
-- Assigns sustainability rating
+Evaluates the characteristics and potential usability of the submitted waste material.
+
+- Identifies the waste category
+- Evaluates recyclability
+- Generates a waste quality score
+- Assigns a sustainability rating
 
 ### 3. Buyer Matcher
 
-- Searches buyer demands
-- Matches waste categories
-- Allows ±100 kg quantity flexibility
+Identifies buyers whose material requirements align with available waste listings.
+
+- Retrieves relevant buyer demands
+- Compares material categories
+- Evaluates quantity compatibility
+- Supports a quantity flexibility of ±100 kg
 
 ### 4. Buyer Ranking Agent
 
-Ranks buyers using:
+Prioritizes potential buyers using multiple matching parameters.
 
-- Category Match
-- Quantity Similarity
-- Historical Match Success
-- Sustainability Priority
+- Material category compatibility
+- Quantity similarity
+- Historical matching success
+- Sustainability preferences
 
 ### 5. Price Recommendation Agent
 
-Calculates:
+Provides pricing guidance based on available market and listing information.
 
-- Recommended Price/kg
-- Bulk Discounts
-- Market Demand Analysis
-- Historical Pricing
+- Suggested price per kilogram
+- Bulk purchase discounts
+- Market demand analysis
+- Historical pricing information
 
 ### 6. Sustainability Agent
 
-Calculates:
+Estimates the environmental benefits associated with reusing waste materials.
 
-- Carbon Emissions Saved
-- Landfill Reduction
-- Environmental Impact Score
+- Carbon emissions saved
+- Landfill waste reduction
+- Environmental impact score
 
 ### 7. Recommendation Agent
 
-Combines all previous results and stores:
+Combines the results generated by the preceding agents to produce the final recommendation.
 
-- AI Recommendation
-- Match Score
-- Sustainability Metrics
-- Final Reasoning
+- AI-generated recommendations
+- Buyer match scores
+- Sustainability metrics
+- Explanation of recommendation results
 
-# 📁 Repository Structure
+### AI Workflow
 
+```text
+Supplier Submits Waste Listing
+             |
+             v
+      Listing Validation
+             |
+             v
+        Waste Analysis
+             |
+             v
+        Buyer Matching
+             |
+             v
+        Buyer Ranking
+             |
+             v
+     Price Recommendation
+             |
+             v
+   Sustainability Assessment
+             |
+             v
+    Final AI Recommendation
 ```
+
+---
+
+## 📁 Project Structure
+
+```text
 ReuseHub/
-│
+|
 ├── backend/
 │   ├── config/
 │   │   ├── db.js
@@ -276,19 +270,26 @@ ReuseHub/
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Installation and Setup
 
-## 1. Clone Repository
+### Prerequisites
+
+Make sure the following are installed:
+
+- Node.js
+- npm
+- MongoDB account or connection string
+- Google OAuth credentials (if using Google Sign-In)
+
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/ReuseHub.git
+git clone https://github.com/Mahi-Kansara-19/ReuseHub.git
 
 cd ReuseHub
 ```
 
----
-
-## 2. Install Backend Dependencies
+### 2. Install Backend Dependencies
 
 ```bash
 cd backend
@@ -296,9 +297,7 @@ cd backend
 npm install
 ```
 
----
-
-## 3. Install Frontend Dependencies
+### 3. Install Frontend Dependencies
 
 ```bash
 cd ../frontend
@@ -308,9 +307,11 @@ npm install
 
 ---
 
-# 🔐 Environment Variables
+## 🔐 Environment Variables
 
-## Backend (.env)
+Create a `.env` file inside the backend directory.
+
+### Backend Configuration
 
 ```env
 PORT=5000
@@ -330,9 +331,9 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret
 FRONTEND_URL=http://localhost:5173
 ```
 
----
+Create another `.env` file inside the frontend directory.
 
-## Frontend (.env)
+### Frontend Configuration
 
 ```env
 VITE_API_URL=http://localhost:5000/api
@@ -340,11 +341,15 @@ VITE_API_URL=http://localhost:5000/api
 VITE_GOOGLE_CLIENT_ID=your_google_client_id
 ```
 
+Replace the placeholder values with your actual credentials. Do not upload secret credentials to GitHub.
+
 ---
 
-# ▶️ Running Locally
+## ▶️ Running the Application
 
-## Start Backend
+### Start the Backend
+
+Open a terminal:
 
 ```bash
 cd backend
@@ -352,15 +357,15 @@ cd backend
 npm run dev
 ```
 
-Backend runs on
+Backend URL:
 
-```
+```text
 http://localhost:5000
 ```
 
----
+### Start the Frontend
 
-## Start Frontend
+Open another terminal:
 
 ```bash
 cd frontend
@@ -368,387 +373,251 @@ cd frontend
 npm run dev
 ```
 
-Frontend runs on
+Frontend URL:
 
-```
+```text
 http://localhost:5173
 ```
 
 ---
 
-# 🌐 Production Deployment
+## 🔌 API Endpoints
 
-## Frontend (Vercel)
+The backend provides REST APIs for authentication, waste listings, buyer demands, AI processing, analytics, certificates, and contact requests.
 
-https://reuse-hub-neon.vercel.app
-
----
-
-## Backend (Render)
-
-https://reusehub-nfqo.onrender.com
-
----
-
-# 🚀 Deployment Steps
-
-## Backend (Render)
-
-Configure the following Environment Variables:
-
-```env
-MONGO_URI=your_mongodb_connection_string
-
-JWT_SECRET=your_jwt_secret
-
-EMAIL_USER=your_email
-
-EMAIL_PASS=your_email_password
-
-GOOGLE_CLIENT_ID=your_google_client_id
-
-GOOGLE_CLIENT_SECRET=your_google_client_secret
-
-FRONTEND_URL=https://reuse-hub-neon.vercel.app
-```
-
----
-
-## Frontend (Vercel)
-
-Configure:
-
-```env
-VITE_API_URL=https://reusehub-nfqo.onrender.com/api
-
-VITE_GOOGLE_CLIENT_ID=your_google_client_id
-```
-
----
-
-## Google Cloud Console
-
-### Authorized JavaScript Origins
-
-```
-http://localhost:5173
-
-https://reuse-hub-neon.vercel.app
-```
-
----
-
-### Authorized Redirect URI
-
-```
-https://reusehub-nfqo.onrender.com/api/auth/google/callback
-```
-
----
-
-# 🔌 API Endpoints
-
-## Authentication
+### Authentication
 
 | Method | Endpoint | Description |
-|---------|----------|-------------|
-| POST | `/api/auth/register` | Register User |
-| POST | `/api/auth/login` | Login |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Authenticate user |
 | POST | `/api/auth/google` | Google Sign-In |
-| GET | `/api/auth/profile` | Get Profile |
-| PUT | `/api/auth/profile` | Update Profile |
-| PUT | `/api/auth/change-password` | Change Password |
+| GET | `/api/auth/profile` | Retrieve user profile |
+| PUT | `/api/auth/profile` | Update profile |
+| PUT | `/api/auth/change-password` | Change password |
 
----
-
-## Waste Listings
+### Waste Listings
 
 | Method | Endpoint |
-|---------|----------|
+|---|---|
 | GET | `/api/listings` |
 | POST | `/api/listings` |
 | PUT | `/api/listings/:id` |
 | DELETE | `/api/listings/:id` |
 
----
-
-## Buyer Demands
+### Buyer Demands
 
 | Method | Endpoint |
-|---------|----------|
+|---|---|
 | GET | `/api/demands` |
 | POST | `/api/demands` |
 | PUT | `/api/demands/:id` |
 | DELETE | `/api/demands/:id` |
 
----
+### AI Services
 
-## AI
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/ai/analyze/:listingId` | Analyze a waste listing |
+| GET | `/api/ai/recommendation/:listingId` | Retrieve AI recommendations |
+| POST | `/api/ai/share-contact` | Share contact information |
 
-| Method | Endpoint |
-|---------|----------|
-| POST | `/api/ai/analyze/:listingId` |
-| GET | `/api/ai/recommendation/:listingId` |
-| POST | `/api/ai/share-contact` |
+### Analytics
 
----
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/analytics` | Retrieve dashboard analytics |
+| GET | `/api/analytics/public` | Retrieve public statistics |
 
-## Analytics
+### Certificates
 
-| Method | Endpoint |
-|---------|----------|
-| GET | `/api/analytics` |
-| GET | `/api/analytics/public` |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/certificates` | Retrieve certificates |
+| POST | `/api/certificates/generate` | Generate sustainability certificate |
 
----
+### Contact
 
-## Certificates
-
-| Method | Endpoint |
-|---------|----------|
-| GET | `/api/certificates` |
-| POST | `/api/certificates/generate` |
-
----
-
-## Contact
-
-| Method | Endpoint |
-|---------|----------|
-| POST | `/api/contact` |
-
-# 🔐 Authentication & Authorization
-
-ReuseHub implements secure authentication using **JWT (JSON Web Tokens)** along with **Google Sign-In**.
-
-### Authentication Features
-
-- Email & Password Login
-- Google OAuth Login
-- JWT-based Authentication
-- Password Hashing using bcrypt
-- Forgot Password via Email
-- Change Password
-- Protected Routes
-- Role-based Access Control
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/contact` | Submit a contact request |
 
 ---
 
-# 👥 User Roles
+## 👥 User Roles
 
-## 🏭 Supplier
+### Supplier
 
 Suppliers can:
 
-- Register/Login
-- Create Waste Listings
-- Edit/Delete Listings
-- View AI Recommendations
-- Match with Buyers
-- Generate Sustainability Certificates
-- View Dashboard Analytics
+- Register and log in
+- Publish, edit, and delete waste listings
+- Access AI-generated analysis
+- Review buyer recommendations
+- Generate sustainability certificates
+- Monitor dashboard statistics
 
----
-
-## 🛒 Buyer
+### Buyer
 
 Buyers can:
 
-- Register/Login
-- Browse Marketplace
-- Create Material Demands
-- Search Listings
-- View AI Ranked Matches
-- Contact Suppliers
+- Register and log in
+- Browse available waste materials
+- Submit material requirements
+- Search and filter listings
+- View AI-ranked matches
+- Contact suppliers
 
----
-
-## 👨‍💼 Admin
+### Administrator
 
 Administrators can:
 
-- View Platform Statistics
-- Monitor Listings
-- Manage Users
-- Access Admin Dashboard
-- Analyze Marketplace Data
+- View platform statistics
+- Monitor waste listings
+- Manage registered users
+- Access administrative dashboards
+- Review marketplace activity
 
 ---
 
-# 📊 Sustainability Metrics
+## 🌱 Sustainability Metrics
 
-ReuseHub automatically calculates environmental impact for every successful recycling transaction.
+ReuseHub provides environmental impact information related to waste reuse and recycling.
 
-Metrics include:
+The tracked metrics include:
 
-- 🌱 Carbon Emissions Saved
-- ♻️ Waste Recycled
-- 🏭 Landfill Reduction
-- 🌍 Sustainability Score
-- 📈 Environmental Impact
+- Carbon emissions saved
+- Total waste recycled
+- Estimated landfill reduction
+- Sustainability score
+- Overall environmental impact
 
----
-
-# 🏆 Sustainability Certificates
-
-After successful recycling, suppliers can generate professional certificates containing:
-
-- Business Information
-- Waste Details
-- Carbon Savings
-- Sustainability Score
-- QR Code Verification
-- Printable PDF Format
+These insights help communicate the environmental value of reusing available materials.
 
 ---
 
-# 🤖 AI Workflow Summary
+## 🏆 Sustainability Certificates
 
-Every listing passes through the following pipeline:
+For successful recycling transactions, suppliers can generate sustainability certificates containing:
 
-```
-Supplier Creates Listing
-            │
-            ▼
-Listing Validator
-            │
-            ▼
-Waste Analysis
-            │
-            ▼
-Buyer Matching
-            │
-            ▼
-Buyer Ranking
-            │
-            ▼
-Price Recommendation
-            │
-            ▼
-Sustainability Analysis
-            │
-            ▼
-Final AI Recommendation
-```
-
-The AI workflow ensures accurate waste analysis, optimized pricing, sustainability insights, and intelligent buyer matching.
+- Business information
+- Waste-material details
+- Estimated carbon savings
+- Sustainability score
+- QR code verification
+- Downloadable and printable PDF format
 
 ---
 
-# 📈 Future Enhancements
+## 🌐 Deployment
 
-Some planned improvements include:
+ReuseHub is deployed using the following services:
 
-- AI Chat Assistant
-- Live Chat Between Buyers & Suppliers
-- Real-time Notifications
-- Payment Gateway Integration
-- Waste Pickup Scheduling
-- AI Demand Forecasting
-- Mobile Application
-- Barcode & QR Waste Tracking
-- Carbon Credit Marketplace
-- Multi-language Support
+| Component | Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
+
+**Live Frontend:**  
+https://reuse-hub-neon.vercel.app
+
+**Backend API:**  
+https://reusehub-nfqo.onrender.com
+
+For production deployment, configure the required environment variables in the hosting dashboards and update the Google Cloud Console origins and redirect URI to match the deployed application.
 
 ---
 
-# 🤝 Contributing
+## 🚀 Future Enhancements
 
-Contributions are always welcome!
+Potential improvements for future versions include:
 
-1. Fork the repository
+- AI-powered conversational assistant
+- Real-time buyer-supplier communication
+- Instant notifications
+- Online payment integration
+- Waste collection scheduling
+- AI-based demand forecasting
+- Dedicated mobile application
+- Barcode and QR-based waste tracking
+- Carbon credit marketplace
+- Multi-language support
 
-2. Create a feature branch
+---
+
+## 🤝 Contributing
+
+Contributions and suggestions are welcome.
+
+1. Fork the repository.
+2. Create a separate feature branch.
 
 ```bash
-git checkout -b feature-name
+git checkout -b feature/your-feature
 ```
 
-3. Commit your changes
+3. Commit your changes.
 
 ```bash
-git commit -m "Added new feature"
+git commit -m "Describe your changes"
 ```
 
-4. Push to your branch
+4. Push your branch.
 
 ```bash
-git push origin feature-name
+git push origin feature/your-feature
 ```
 
-5. Open a Pull Request
+5. Submit a Pull Request describing your updates.
 
 ---
 
-# 📸 Screenshots
+## 📸 Screenshots
 
-You can add screenshots here after uploading them to GitHub.
+Application screenshots can be added to a `screenshots/` directory.
 
-Example:
+Suggested screenshots:
 
-```
+```text
 screenshots/
-
+|
 ├── Home.png
 ├── Dashboard.png
 ├── Marketplace.png
 ├── Login.png
 ├── AI-Recommendation.png
-├── Certificate.png
+└── Certificate.png
 ```
 
-Then display them like:
+To display a screenshot:
 
 ```markdown
-## Home
-
-![Home](screenshots/Home.png)
-
-## Dashboard
-
-![Dashboard](screenshots/Dashboard.png)
+![Marketplace](screenshots/Marketplace.png)
 ```
 
 ---
 
-# 📄 License
+## 📄 License
 
 This project is licensed under the **ISC License**.
 
-You are free to use, modify, and distribute this project in accordance with the license.
+Refer to the `LICENSE` file for the applicable terms and conditions.
 
 ---
 
-# 👩‍💻 Author
+## 🤝 Project Information
 
-**Rishika Shah**
+ReuseHub was developed as a collaborative software project. This README describes the platform's objectives, features, architecture, technology stack, and setup instructions.
 
-Integrated MSc IT Student
-
-GLS University
+Individual development contributions should be attributed separately and accurately.
 
 ---
 
-# 🌍 Live Links
+## 💚 Building a More Circular Economy
 
-### Frontend
+ReuseHub aims to make industrial and commercial waste a valuable resource by connecting businesses that generate reusable materials with those that can put them to productive use.
 
-https://reuse-hub-neon.vercel.app
+By bringing together AI-assisted material evaluation, intelligent matching, and sustainability reporting, the platform supports more efficient resource utilization and a reduced environmental footprint.
 
-### Backend API
-
-https://reusehub-nfqo.onrender.com
-
----
-
-# 💚 About ReuseHub
-
-ReuseHub is more than a marketplace—it's a step toward a cleaner and more sustainable future.
-
-By combining **Artificial Intelligence**, **Circular Economy principles**, and **Smart Waste Management**, ReuseHub empowers businesses to transform waste into valuable resources while reducing environmental impact.
-
-Together, we can build a greener tomorrow. 🌱
-
----
-
-⭐ **If you found this project helpful, don't forget to star the repository!**
+**Turning waste into opportunity, one connection at a time.** ♻️
