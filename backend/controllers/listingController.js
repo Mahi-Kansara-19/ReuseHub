@@ -241,10 +241,28 @@ const deleteListing = async (req, res) => {
   }
 };
 
+// @desc    Get listings by user ID
+// @route   GET /api/listings/user/:userId
+// @access  Public
+const getListingsByUserId = async (req, res) => {
+  try {
+    const { userId } = req.params;
+    const listings = await WasteListing.find({ owner: userId }).sort({
+      createdAt: -1,
+    });
+    res.status(200).json(listings);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
+
 module.exports = {
   createListing,
   getAllListings,
   getMyListings,
+  getListingsByUserId,
   updateListing,
   deleteListing,
 };

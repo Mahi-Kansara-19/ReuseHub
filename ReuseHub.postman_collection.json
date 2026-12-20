@@ -264,6 +264,14 @@
           }
         },
         {
+          "name": "Get Listings By User ID",
+          "request": {
+            "auth": { "type": "noauth" },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/listings/user/{{userId}}"
+          }
+        },
+        {
           "name": "Update Listing",
           "request": {
             "method": "PUT",

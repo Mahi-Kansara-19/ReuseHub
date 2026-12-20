@@ -4,6 +4,7 @@ const {
   createListing,
   getAllListings,
   getMyListings,
+  getListingsByUserId,
   updateListing,
   deleteListing,
 } = require("../controllers/listingController");
@@ -18,6 +19,9 @@ router
 
 // Protected route to read own listings
 router.get("/my", protect, getMyListings);
+
+// Public route to read listings by user ID
+router.get("/user/:userId", getListingsByUserId);
 
 // Protected routes to update and delete listings
 router
