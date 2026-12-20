@@ -72,6 +72,8 @@ app.use(express.urlencoded({ extended: true }));
 // Core API Routes
 app.use("/api/auth", require("./routes/authRoutes"));
 //app.use("/api/auth", require("./routes/googleAuthRoutes")); // Google Passport Auth Routes
+app.use("/api/buyers", require("./routes/buyerRoutes"));
+app.use("/api/suppliers", require("./routes/supplierRoutes"));
 app.use("/api/listings", require("./routes/listingRoutes"));
 app.use("/api/demands", require("./routes/demandRoutes"));
 app.use("/api/matches", require("./routes/matchRoutes"));
